@@ -1,0 +1,33 @@
+package org.example.lab7_iweb_20206073.Bean;
+
+public class Dueno {
+
+    private int iddueno;
+    private String nombre;
+    private String telefono;
+
+
+    public int getIddueno() {
+        return iddueno;
+    }
+
+    public void setIddueno(int iddueno) {
+        this.iddueno = iddueno;
+    }
+
+    public String getNombre() {
+        return nombre;
+    }
+
+    public void setNombre(String nombre) {
+        this.nombre = nombre;
+    }
+
+    public String getTelefono() {
+        return telefono;
+    }
+
+    public void setTelefono(String telefono) {
+        this.telefono = telefono;
+    }
+}
